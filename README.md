@@ -2,10 +2,17 @@
 
 Thinking in systems. Building automations. Finding better ways to work.
 
-## Učim – free language apps for the Balkans
-Learn languages from A1 to C2 with explanations in Bosnian, Croatian, Serbian and Montenegrin. Free forever, no locked lessons.
+## Učim
 
-All apps of the series: [elKazel/ucim](https://github.com/elKazel/ucim) · Website: [ucim.app](https://ucim.app)
+Besplatne aplikacije za učenje jezika, s objašnjenjima na bosanskom, hrvatskom, srpskom i crnogorskom. Glavni repozitorij serije: [elKazel/ucim](https://github.com/elKazel/ucim)
+
+| Aplikacija | Jezik | Preuzimanje |
+|---|---|---|
+| **Učim Deutsch** | njemački, A1–C2 | [elKazel/ucim-deutsch](https://github.com/elKazel/ucim-deutsch/releases) |
+| **Učim English** | engleski, A1–C2 | [elKazel/ucim-english](https://github.com/elKazel/ucim-english/releases) |
+
+- Web: https://ucim.app
+- Kontakt: info@ucim.app
 
 ## Tools
 - [**faceless-shorts-kit**](https://github.com/elKazel/faceless-shorts-kit) – agent workflow + Remotion template for faceless YouTube Shorts, Reels and TikToks.
