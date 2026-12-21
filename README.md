@@ -1,10 +1,16 @@
-- 👋 Hi, I’m @elKazel
-- 👀 I’m interested in learning and self-improvement
-- 🌱 I’m currently learning ... basic CS (cs50x)
-- 💞️ I’m looking to collaborate on ... interessting projects to start my journey
-- 📫 How to reach me ... ajdinelkaz@gmail.com
+### Hi, I'm Elkaz 👋
 
-<!---
-elKazel/elKazel is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Thinking in systems. Building automations. Finding better ways to work.
+
+## Učim – free language apps for the Balkans
+Learn languages from A1 to C2 with explanations in Bosnian, Croatian, Serbian and Montenegrin. Free forever, no locked lessons.
+
+| App | Language | Downloads |
+|---|---|---|
+| **Učim Deutsch** | German, A1–C2 | [elKazel/ucim](https://github.com/elKazel/ucim) |
+| **Učim English** | English, A1–C2 | [elKazel/ucim-english](https://github.com/elKazel/ucim-english) |
+
+Overview of the series: [elKazel/ucim](https://github.com/elKazel/ucim) · Website: [ucim.app](https://ucim.app)
+
+## Tools
+- [**faceless-shorts-kit**](https://github.com/elKazel/faceless-shorts-kit) – agent workflow + Remotion template for faceless YouTube Shorts, Reels and TikToks.
